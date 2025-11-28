@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Seja Bem-vindo</h2>
+
+        <form>
+            <label>Email:</label>
+            <input type="text">
+
+            <label>Senha:</label>
+            <input type="password">
+
+            <label>Você é:</label>
+            <select id="tipoUsuario">
+                <option value="admin">Administrador</option>
+                <option value="atendente">Atendente</option>
+                <option value="medico">Médico</option>
+            </select>
+
+            <button type="button" onclick="entrar()">Entrar</button>
+        </form>
+    </div>
+
+    <!--  JS AQUI EMBAIXO  -->
+    <script>
+        function entrar() {
+            const tipo = document.getElementById("tipoUsuario").value;
+
+            if (tipo === "admin") {
+                window.location.href = "admin.html";
+            } 
+            else if (tipo === "atendente") {
+                window.location.href = "atendente.html";
+            } 
+            else if (tipo === "medico") {
+                window.location.href = "medico.html";
+            }
+        }
+    </script>
+
+</body>
+</html>
